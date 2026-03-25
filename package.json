@@ -24,6 +24,7 @@
 		"jiti": "2.6.1"
 	},
 	"dependencies": {
+		"sql.js": "^1.13.0",
 		"obsidian": "latest"
 	}
 }
